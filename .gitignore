@@ -1,0 +1,14 @@
+ai_squad.db
+*.db
+.env
+.env.*
+*secret*
+*credential*
+*token*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backups/
+*_backup.*
+*_before_*
